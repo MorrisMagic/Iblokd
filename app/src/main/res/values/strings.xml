@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">LearnKotlin</string>
+    <string name="accessibility_service_description">Service to block apps from opening</string>
+</resources>
